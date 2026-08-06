@@ -1,91 +1,99 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>면 종류 선택</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>면 종류 선택</title>
 
-    <style>
-        body{
-            font-family: Arial, sans-serif;
-            background:#f5f5f5;
-            margin:0;
-            padding:20px;
-        }
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f3f3f3;
+    margin:0;
+}
 
-        .box{
-            max-width:500px;
-            margin:auto;
-            background:white;
-            border-radius:15px;
-            padding:25px;
-            box-shadow:0 0 15px rgba(0,0,0,.1);
-        }
+.container{
+    max-width:700px;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+}
 
-        h1{
-            text-align:center;
-        }
+h1{
+    text-align:center;
+}
 
-        .item{
-            margin:10px 0;
-            padding:12px;
-            border:1px solid #ddd;
-            border-radius:10px;
-        }
+label{
+    display:block;
+    margin:10px 0;
+    font-size:18px;
+}
 
-        button{
-            width:100%;
-            padding:15px;
-            margin-top:20px;
-            background:#2b7cff;
-            color:white;
-            border:none;
-            border-radius:10px;
-            font-size:18px;
-            cursor:pointer;
-        }
+input[type=text],input[type=number]{
+    width:100%;
+    padding:12px;
+    margin-top:5px;
+    margin-bottom:20px;
+    font-size:18px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
 
-        button:hover{
-            background:#155ee9;
-        }
-    </style>
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+}
+
+button{
+    width:100%;
+    padding:18px;
+    background:#2196F3;
+    color:white;
+    font-size:22px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    margin-top:25px;
+}
+
+button:hover{
+    background:#1976D2;
+}
+</style>
 
 </head>
 
 <body>
 
-<div class="box">
+<div class="container">
 
 <h1>🍜 면 종류 선택</h1>
 
-<p><b>주문하신 면 종류를 선택해주세요.</b></p>
+<label>
+거래처명
+<input type="text" id="name" placeholder="예 : 홍길동식당">
+</label>
 
-<div class="item"><input type="radio" name="noodle"> 참중화면</div>
-<div class="item"><input type="radio" name="noodle"> 생중화면</div>
-<div class="item"><input type="radio" name="noodle"> 부추중화면</div>
-<div class="item"><input type="radio" name="noodle"> 생소면</div>
-<div class="item"><input type="radio" name="noodle"> 도야짬뽕</div>
-<div class="item"><input type="radio" name="noodle"> 도야수제비</div>
-<div class="item"><input type="radio" name="noodle"> 명동칼국수</div>
-<div class="item"><input type="radio" name="noodle"> 칼국수</div>
-<div class="item"><input type="radio" name="noodle"> 생메밀국수</div>
-<div class="item"><input type="radio" name="noodle"> 미진메밀</div>
-<div class="item"><input type="radio" name="noodle"> 생라멘</div>
-<div class="item"><input type="radio" name="noodle"> 홍콩면</div>
+<label>
+수량
+<input type="number" id="qty" value="1" min="1">
+</label>
 
-<button onclick="finish()">선택 완료</button>
+<h2>면 종류 선택 (중복 가능)</h2>
 
-</div>
+<div class="grid">
 
-<script>
-
-function finish(){
-
-alert("선택이 완료되었습니다.");
-
-}
-
-</script>
-
-</body>
-</html>
+<label><input type="checkbox"> 참중화면</label>
+<label><input type="checkbox"> 부추중화면</label>
+<label><input type="checkbox"> 생소면</label>
+<label><input type="checkbox"> 도아짬뽕</label>
+<label><input type="checkbox"> 명동칼국수</label>
+<label><input type="checkbox"> 칼국수</label>
+<label><input type="checkbox"> 청수메밀</label>
+<label><input type="checkbox"> 생메밀국수</label>
+<label><input type="checkbox"> 요요키라멘</label>
+<label><input type="checkbox"> 라멘</label>
+<label><input type="checkbox"> 미진메밀</label>
+<label><input type="checkbox"> 생중화면</label>
